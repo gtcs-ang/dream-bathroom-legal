@@ -1,143 +1,59 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Data Deletion | Dream Bathroom</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: #0b0b0b;
-      color: #e8e5df;
-      font-family: Arial, sans-serif;
-      line-height: 1.75;
-    }
-    header {
-      padding: 24px 7%;
-      border-bottom: 1px solid #29251c;
-      color: #d4af63;
-      font-size: 13px;
-      font-weight: bold;
-      letter-spacing: 3px;
-    }
-    main {
-      max-width: 850px;
-      margin: 55px auto;
-      padding: 0 25px;
-    }
-    h1, h2 { font-family: Georgia, serif; }
-    h1 { font-size: 40px; line-height: 1.2; }
-    h2 { color: #d4af63; margin-top: 38px; }
-    a { color: #e4bd71; }
-    .panel {
-      background: #171717;
-      border-left: 3px solid #d4af63;
-      padding: 22px;
-      margin: 30px 0;
-    }
-    footer {
-      border-top: 1px solid #29251c;
-      padding: 25px;
-      text-align: center;
-      color: #aaa;
-      font-size: 13px;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete your account · Dream Bathroom</title>
+<meta name="robots" content="index">
+<style>
+:root { --bg: #0b0b0b; --panel: #151515; --text: #eeeae2; --muted: #b9b2a6; --gold: #d8b36a; --line: #2a2723; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+header { border-bottom: 1px solid var(--line); padding: 18px 20px; }
+header .brand { color: var(--gold); letter-spacing: .28em; font-size: 12px; font-weight: 600; text-transform: uppercase; }
+nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 10px; }
+nav a { color: var(--muted); text-decoration: none; font-size: 14px; }
+nav a:hover, nav a:focus { color: var(--gold); text-decoration: underline; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 20px 64px; }
+h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 600; font-size: 30px; line-height: 1.2; margin: 8px 0 18px; }
+h2 { color: var(--gold); font-size: 19px; margin: 34px 0 10px; }
+h3 { font-size: 17px; margin: 24px 0 8px; }
+a { color: var(--gold); }
+code { background: var(--panel); padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+ul, ol { padding-left: 22px; } li { margin: 4px 0; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0; }
+.table { overflow-x: auto; margin: 14px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--panel); color: var(--gold); font-weight: 600; }
+blockquote { margin: 14px 0; padding: 10px 14px; border-left: 3px solid var(--gold); background: var(--panel); color: var(--muted); }
+mark.todo { background: #5a1d14; color: #ffd9cf; padding: 0 4px; border-radius: 3px; font-weight: 600; }
+.draft { background: #5a1d14; color: #ffd9cf; padding: 12px 20px; font-weight: 600; text-align: center; }
+footer { color: var(--muted); font-size: 13px; text-align: center; padding: 0 20px 40px; }
+</style>
 </head>
 <body>
-<header>DREAM BATHROOM STUDIO</header>
-
+<header><div class="brand">Dream Bathroom</div><nav aria-label="Legal pages"><a href="privacy">Privacy Policy</a><a href="terms">Terms of Service</a><a href="delete-account">Delete your account</a></nav></header>
 <main>
-  <h1>Data Deletion Request</h1>
-  <p>
-    This page explains how users of the
-    <strong>Dream Bathroom</strong> Android application
-    can request deletion of their personal data.
-  </p>
-
-  <h2>1. How to request deletion</h2>
-  <div class="panel">
-    <p>
-      Send an email to
-      <a href="mailto:dreambathroom.support@gmail.com?subject=Dream%20Bathroom%20-%20Data%20Deletion%20Request">
-        dreambathroom.support@gmail.com
-      </a>
-    </p>
-    <p>
-      Subject: <strong>Dream Bathroom - Data Deletion Request</strong>
-    </p>
-    <p>
-      Include any information reasonably necessary to
-      identify the relevant app data or support correspondence.
-      Do not send passwords or sensitive documents.
-    </p>
-  </div>
-
-  <h2>2. What data can be deleted?</h2>
-  <p>
-    Depending on the features you have used, your
-    request may cover:
-  </p>
-  <ul>
-    <li>Support emails and associated correspondence.</li>
-    <li>Server-side app identifiers and associated records, if any.</li>
-    <li>Uploaded bathroom photos and generated designs, if applicable.</li>
-    <li>Other personal information held by Dream Bathroom Studio.</li>
-  </ul>
-
-  <h2>3. Information stored on your device</h2>
-  <p>
-    Saved projects, favourites and Cost Estimator entries
-    may be stored locally on your device.
-    You can remove locally stored information using
-    the app's available deletion controls or by
-    clearing the app's data in Android settings.
-  </p>
-  <p>
-    Uninstalling the app does not necessarily delete
-    information held on our servers.
-  </p>
-
-  <h2>4. Processing your request</h2>
-  <p>
-    We will review your request and may ask for
-    reasonable verification to protect your information.
-    We will process valid requests within the time
-    required by applicable data protection law.
-  </p>
-  <p>
-    Some information may need to be retained where
-    required by law, for security, fraud prevention
-    or the resolution of legitimate disputes.
-    We will explain any applicable exceptions.
-  </p>
-
-  <h2>5. Third-party services</h2>
-  <p>
-    Google AdMob and other third-party services may
-    process information under their own privacy policies.
-    Requests concerning data controlled independently
-    by those services may need to be directed to them.
-  </p>
-
-  <h2>6. Contact</h2>
-  <p>
-    Developer: <strong>Dream Bathroom Studio</strong><br>
-    Email:
-    <a href="mailto:dreambathroom.support@gmail.com">
-      dreambathroom.support@gmail.com
-    </a>
-  </p>
-
-  <p>
-    <a href="privacy.html">View our Privacy Policy</a>
-  </p>
+<h1>Delete your Dream Bathroom account</h1>
+<p>Dream Bathroom Premium uses an <strong>anonymous account</strong>: we never ask for your name, email address or password, and we do not collect a device identifier. The app creates it on our server only when you first subscribe or restore a purchase; the Free Demo does not create one. The account holds your design credits and the link to your Google Play subscription.</p>
+<p><strong>In the app</strong></p>
+<ol><li>Open Dream Bathroom.</li><li>Go to <strong>Profile &gt; Delete my account</strong>.</li><li>Confirm with <strong>Delete</strong>.</li></ol>
+<p>Your account is deleted from our database when you confirm: the account ID and access token, your remaining design credits, your credit history and the stored link to your Google Play subscription (including the purchase token). The database overwrites the deleted records in its file; copies in disk snapshots or on the storage hardware are not covered by this (see "What we keep"). The app does not create a new account afterwards unless you subscribe or restore a purchase again.</p>
+<p><strong>Without the app: request deletion by email</strong></p>
+<p>You do not need to install the app again. Because the account holds no name or email address, it is found through your Google Play order:</p>
+<ol><li>Find the <strong>order number</strong> (it starts with <code>GPA.</code>) in the receipt Google Play emailed you for Dream Bathroom Premium.</li><li>Email <strong><a href="mailto:dreambathroom.support@gmail.com">dreambathroom.support@gmail.com</a></strong> with the subject "Delete my Dream Bathroom account" and the order number. Please forward the Google Play receipt if you still have it.</li><li>We check that the order exists in our Google Play order records, then delete the account linked to it by hand, together with any earlier installation the subscription was restored from, and confirm by email.</li></ol>
+<p>We use the order number only to find and delete the account, and may ask you to confirm the request from the email address of your Google account. We never ask for a password or payment details. We delete the account and confirm within <strong>30 days</strong> (sooner where a law requires).</p>
+<p><strong>Free Demo only:</strong> the Free Demo creates no account on our server, so there is nothing to delete there and we never ask you for a receipt.</p>
+<p><strong>Alternative:</strong> install the app on a phone signed in to the Google account that bought Premium, tap <strong>Restore purchases</strong>, then <strong>Profile &gt; Delete my account</strong>.</p>
+<p><strong>What we keep</strong></p>
+<p>Records of paid orders (Google order number, credits granted, price and dates, and a one-way hash of the purchase token) are kept <strong>without any link to you</strong> for 10 years after the end of the calendar year of the order (Swiss bookkeeping and tax record-keeping rules), and so that deleting and restoring an account cannot grant the same credits twice. Our hosting provider (Render) takes an automatic snapshot of our server's disk once a day and keeps each for 7 days, so deleted account data can remain in a snapshot for up to 7 days. Our server code makes no other backups.</p>
+<p><strong>Your subscription is not cancelled</strong></p>
+<p>Deleting your account does <strong>not</strong> cancel your Google Play subscription. To stop payments, cancel it in Google Play &gt; Payments &amp; subscriptions &gt; Subscriptions. If you later use <strong>Restore purchases</strong> again, an active subscription is linked to a new anonymous account; credits already granted for the current billing period are not granted a second time.</p>
+<p><strong>Data on your phone</strong></p>
+<p>Projects, favourites and Cost Estimator entries are stored only on your phone. Delete them in the app, or uninstall the app to remove them all.</p>
+<p><strong>Free Demo users</strong> have no account on our server: the Free Demo creates none, so there is nothing to delete there. Photos are never sent in the Free Demo. Short-lived abuse-prevention hashes of the installation ID and IP address expire on their own (the same day, or after one hour).</p>
 </main>
-
-<footer>
-  Dream Bathroom Studio &copy; 2026
-</footer>
+<footer>Dream Bathroom Studio · <a href="mailto:dreambathroom.support@gmail.com">dreambathroom.support@gmail.com</a></footer>
 </body>
 </html>
